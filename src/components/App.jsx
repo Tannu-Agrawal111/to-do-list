@@ -1,34 +1,41 @@
-import { useState } from 'react'
-import Header from "./Header.jsx"
-import Form from "./Form.jsx"
-import List from "./List.jsx"
+import { useState, useEffect } from 'react'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+import Navbar from "./Navbar.jsx"
+import TasksPage from "../pages/TasksPage.jsx"
+import NotesPage from "../pages/NotesPage.jsx"
 import './App.css'
 
-// input: Holds the current text typed into the input field.
-
-// setInput: Updates the input value.
-
-// lists: Stores all to-do items as an array.
-
-// setLists: Updates the lists array.
-
-
 function App() {
+  const [theme, setTheme] = useState('light');
 
-  const [lists , setLists] = useState([]);
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme);
+  }, [theme]);
 
+  const toggleTheme = () => {
+    setTheme(theme === 'light' ? 'dark' : 'light');
+  };
 
   return (
-    <div className='container'>
+    <Router>
+      <div className="app-wrapper">
+        <Navbar />
+        
+        {/* Theme toggle moved to App.jsx for global access if needed, 
+            but for now, we can keep it in the individual pages or Navbar */}
+        <div style={{ position: 'fixed', bottom: '2rem', right: '2rem', zIndex: 1000 }}>
+          <button className="theme-toggle" onClick={toggleTheme} style={{ boxShadow: 'var(--shadow-lg)' }}>
+            {theme === 'light' ? '🌙' : '☀️'}
+          </button>
+        </div>
 
-      <Header />
-
-      <Form lists = {lists} setLists = {setLists}/>
-
-      <List lists = {lists}  setLists = {setLists} />
-    </div>
+        <Routes>
+          <Route path="/" element={<TasksPage />} />
+          <Route path="/notes" element={<NotesPage />} />
+        </Routes>
+      </div>
+    </Router>
   )
 }
 
 export default App
-

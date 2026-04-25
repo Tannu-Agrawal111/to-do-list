@@ -1,12 +1,35 @@
-# React + Vite
+# Multi-Page Productivity Dashboard 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium, modern productivity tool built with **React.js** to manage daily tasks and personal notes efficiently. This project features a high-end Glassmorphism UI, real-time data persistence, and seamless navigation.
 
-Currently, two official plugins are available:
+## ✨ Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **✅ Smart Task Tracker**: Add, edit, delete, and filter tasks with priority badges (High, Medium, Low).
+- **📝 Notes Vault**: A dedicated space for long-form thoughts and creative ideas with a responsive grid layout.
+- **📊 Real-time Stats**: Live tracking of task completion percentages and pending items.
+- **🌗 Dual Theme Support**: Seamlessly switch between Light and Dark modes.
+- **🔍 Intelligent Search**: Quickly find any task or note with live filtering.
+- **💾 Persistent Storage**: All data is automatically saved to LocalStorage, ensuring no data loss on page refreshes.
+- **📱 Fully Responsive**: Optimized for both desktop and mobile devices using Flexbox architecture.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend**: React.js (Hooks, Functional Components)
+- **Routing**: React Router v6
+- **Styling**: Advanced CSS3 (Flexbox, Glassmorphism, CSS Variables)
+- **State Management**: React useState & useEffect
+- **ID Generation**: UUID (crypto.randomUUID)
+
+## 🚀 Getting Started
+
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Run the development server: `npm run dev`
+4. Build for production: `npm run build`
+
+## 📸 UI Screenshots
+
+*(Add your project screenshots here to make it even more impressive!)*
+
+---
+Developed with ❤️ for productivity.

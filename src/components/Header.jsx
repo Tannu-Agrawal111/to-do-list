@@ -2,11 +2,12 @@ import React from 'react'
 
 const Header = () => {
   return (
-    <header className='heading'>
-        <h1>
-            To Do List
-        </h1>
-    </header>
+    <div className="header-section">
+      <h1>Task Tracker</h1>
+      <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>
+        Stay organized and productive.
+      </p>
+    </div>
   )
 }
 
